@@ -34,7 +34,7 @@ export default function AppShell({ children }) {
       <main className="flex-grow">{children}</main>
       <FooterSection />
       <ScrollToTop />
-      <Chatbot />
+      {/* <Chatbot /> */}
       <QuoteModal />
     </>
   );
